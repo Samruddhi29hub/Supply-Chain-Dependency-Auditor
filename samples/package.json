@@ -1,0 +1,12 @@
+﻿{
+  "name": "demo-webapp",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "express": "4.17.1",
+    "internal-auth-helper": "1.0.2"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
