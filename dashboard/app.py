@@ -1,4 +1,4 @@
-"""Streamlit dashboard for Supply Chain Dependency Auditor."""
+﻿"""Streamlit dashboard for Supply Chain Dependency Auditor."""
 import json
 import sys
 from pathlib import Path
@@ -18,7 +18,7 @@ st.set_page_config(
     page_icon="???",
     layout="wide",
 )
-st.title("??? Supply Chain Dependency Auditor")
+st.title("Supply Chain Dependency Auditor")
 st.caption("Dashboard, Risk Score & Reports Module (PGCP-ITISS-007)")
 # Sidebar: upload scan JSON or use sample data
 st.sidebar.header("Scan Data")
@@ -127,16 +127,17 @@ st.divider()
 st.subheader("Export Reports")
 dl_col1, dl_col2 = st.columns(2)
 dl_col1.download_button(
-    label="?? Download JSON Report",
+    label="Download JSON Report",
     data=export_json_report(scan_data),
     file_name=f"{scan_data.get('project_name', 'audit')}_report.json",
     mime="application/json",
     use_container_width=True,
 )
 dl_col2.download_button(
-    label="?? Download HTML Report",
+    label="Download HTML Report",
     data=export_html_report(scan_data),
     file_name=f"{scan_data.get('project_name', 'audit')}_report.html",
     mime="text/html",
     use_container_width=True,
 )
+
