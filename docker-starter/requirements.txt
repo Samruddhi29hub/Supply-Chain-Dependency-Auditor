@@ -1,0 +1,4 @@
+# PLACEHOLDER for Week 1 Docker starter only.
+# Replace with the team project's real, pinned requirements when the repo is ready.
+streamlit
+plotly

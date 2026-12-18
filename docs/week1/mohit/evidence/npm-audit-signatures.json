@@ -1,0 +1,1181 @@
+{
+  "checked_at_utc": "2026-12-13T17:39:12.667847+00:00",
+  "node_version": "v24.22.1",
+  "npm_version": "10.9.4",
+  "prescribed_sequence_note": "--ignore-scripts is on the install command; npm audit signatures is run separately afterwards.",
+  "exercise_1_npm_project": {
+    "commands": [
+      {
+        "command": "npm init -y",
+        "started_at_utc": "2026-12-13T17:39:12.854546+00:00",
+        "exit_code": 0,
+        "stdout": "Wrote to /tmp/mohit-week1-npm-audit-q6gt434d/exercise1-express/package.json:\n\n{\n  \"name\": \"exercise1-express\",\n  \"version\": \"1.0.0\",\n  \"description\": \"\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"echo \\\"Error: no test specified\\\" && exit 1\"\n  },\n  \"keywords\": [],\n  \"author\": \"\",\n  \"license\": \"ISC\"\n}\n\n\n\n",
+        "stderr": ""
+      },
+      {
+        "command": "npm install express --ignore-scripts",
+        "started_at_utc": "2026-12-13T17:39:13.525776+00:00",
+        "exit_code": 0,
+        "stdout": "\nadded 65 packages in 4s\n\n31 packages are looking for funding\n  run `npm fund` for details\n",
+        "stderr": ""
+      },
+      {
+        "command": "npm ls --all",
+        "started_at_utc": "2026-12-13T17:39:17.649380+00:00",
+        "exit_code": 0,
+        "stdout": "exercise1-express@1.0.0 /tmp/mohit-week1-npm-audit-q6gt434d/exercise1-express\n\u2514\u2500\u252c express@5.3.0\n  \u251c\u2500\u252c accepts@2.0.0\n  \u2502 \u251c\u2500\u2500 mime-types@3.0.2 deduped\n  \u2502 \u2514\u2500\u252c negotiator@1.1.0\n  \u2502   \u2514\u2500\u2500 content-type@2.1.0 deduped\n  \u251c\u2500\u252c body-parser@2.4.0\n  \u2502 \u251c\u2500\u2500 bytes@3.1.2\n  \u2502 \u251c\u2500\u2500 content-type@2.1.0 deduped\n  \u2502 \u251c\u2500\u2500 debug@4.4.3 deduped\n  \u2502 \u251c\u2500\u2500 http-errors@2.0.1 deduped\n  \u2502 \u251c\u2500\u252c iconv-lite@0.7.3\n  \u2502 \u2502 \u2514\u2500\u2500 safer-buffer@2.1.2\n  \u2502 \u251c\u2500\u2500 on-finished@2.4.2 deduped\n  \u2502 \u251c\u2500\u2500 qs@6.17.2 deduped\n  \u2502 \u251c\u2500\u252c raw-body@3.0.2\n  \u2502 \u2502 \u251c\u2500\u2500 bytes@3.1.2 deduped\n  \u2502 \u2502 \u251c\u2500\u2500 http-errors@2.0.1 deduped\n  \u2502 \u2502 \u251c\u2500\u2500 iconv-lite@0.7.3 deduped\n  \u2502 \u2502 \u2514\u2500\u2500 unpipe@1.0.0\n  \u2502 \u2514\u2500\u2500 type-is@2.1.0 deduped\n  \u251c\u2500\u2500 content-disposition@2.0.1\n  \u251c\u2500\u2500 content-type@2.1.0\n  \u251c\u2500\u2500 cookie-signature@1.2.2\n  \u251c\u2500\u2500 cookie@0.7.2\n  \u251c\u2500\u252c debug@4.4.3\n  \u2502 \u2514\u2500\u2500 ms@2.1.3\n  \u251c\u2500\u2500 depd@2.0.0\n  \u251c\u2500\u2500 encodeurl@2.0.3\n  \u251c\u2500\u2500 escape-html@1.0.3\n  \u251c\u2500\u2500 etag@1.8.1\n  \u251c\u2500\u252c finalhandler@2.1.1\n  \u2502 \u251c\u2500\u2500 debug@4.4.3 deduped\n  \u2502 \u251c\u2500\u2500 encodeurl@2.0.3 deduped\n  \u2502 \u251c\u2500\u2500 escape-html@1.0.3 deduped\n  \u2502 \u251c\u2500\u2500 on-finished@2.4.2 deduped\n  \u2502 \u251c\u2500\u2500 parseurl@1.3.3 deduped\n  \u2502 \u2514\u2500\u2500 statuses@2.0.2 deduped\n  \u251c\u2500\u2500 fresh@2.0.0\n  \u251c\u2500\u252c http-errors@2.0.1\n  \u2502 \u251c\u2500\u2500 depd@2.0.0 deduped\n  \u2502 \u251c\u2500\u2500 inherits@2.0.4\n  \u2502 \u251c\u2500\u2500 setprototypeof@1.2.0\n  \u2502 \u251c\u2500\u2500 statuses@2.0.2 deduped\n  \u2502 \u2514\u2500\u2500 toidentifier@1.0.1\n  \u251c\u2500\u2500 merge-descriptors@2.0.0\n  \u251c\u2500\u252c mime-types@3.0.2\n  \u2502 \u2514\u2500\u2500 mime-db@1.54.0\n  \u251c\u2500\u252c on-finished@2.4.2\n  \u2502 \u2514\u2500\u2500 ee-first@1.1.1\n  \u251c\u2500\u252c once@1.4.0\n  \u2502 \u2514\u2500\u2500 wrappy@1.0.2\n  \u251c\u2500\u2500 parseurl@1.3.3\n  \u251c\u2500\u252c proxy-addr@2.0.8\n  \u2502 \u251c\u2500\u2500 forwarded@0.2.0\n  \u2502 \u2514\u2500\u2500 ipaddr.js@1.9.1\n  \u251c\u2500\u252c qs@6.17.2\n  \u2502 \u251c\u2500\u2500 es-define-property@1.0.1\n  \u2502 \u2514\u2500\u252c side-channel@1.1.1\n  \u2502   \u251c\u2500\u2500 es-errors@1.3.0\n  \u2502   \u251c\u2500\u2500 object-inspect@1.14.0\n  \u2502   \u251c\u2500\u252c side-channel-list@1.0.1\n  \u2502   \u2502 \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u2514\u2500\u2500 object-inspect@1.14.0 deduped\n  \u2502   \u251c\u2500\u252c side-channel-map@1.0.1\n  \u2502   \u2502 \u251c\u2500\u252c call-bound@1.0.4\n  \u2502   \u2502 \u2502 \u251c\u2500\u252c call-bind-apply-helpers@1.0.2\n  \u2502   \u2502 \u2502 \u2502 \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u2502 \u2502 \u2514\u2500\u2500 function-bind@1.1.2 deduped\n  \u2502   \u2502 \u2502 \u2514\u2500\u2500 get-intrinsic@1.3.0 deduped\n  \u2502   \u2502 \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u251c\u2500\u252c get-intrinsic@1.3.0\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 call-bind-apply-helpers@1.0.2 deduped\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 es-define-property@1.0.1 deduped\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u2502 \u251c\u2500\u252c es-object-atoms@1.1.2\n  \u2502   \u2502 \u2502 \u2502 \u2514\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 function-bind@1.1.2\n  \u2502   \u2502 \u2502 \u251c\u2500\u252c get-proto@1.0.1\n  \u2502   \u2502 \u2502 \u2502 \u251c\u2500\u252c dunder-proto@1.0.1\n  \u2502   \u2502 \u2502 \u2502 \u2502 \u251c\u2500\u2500 call-bind-apply-helpers@1.0.2 deduped\n  \u2502   \u2502 \u2502 \u2502 \u2502 \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502   \u2502 \u2502 \u2502 \u2502 \u2514\u2500\u2500 gopd@1.2.0 deduped\n  \u2502   \u2502 \u2502 \u2502 \u2514\u2500\u2500 es-object-atoms@1.1.2 deduped\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 gopd@1.2.0\n  \u2502   \u2502 \u2502 \u251c\u2500\u2500 has-symbols@1.1.0\n  \u2502   \u2502 \u2502 \u251c\u2500\u252c hasown@2.0.4\n  \u2502   \u2502 \u2502 \u2502 \u2514\u2500\u2500 function-bind@1.1.2 deduped\n  \u2502   \u2502 \u2502 \u2514\u2500\u2500 math-intrinsics@1.1.0\n  \u2502   \u2502 \u2514\u2500\u2500 object-inspect@1.14.0 deduped\n  \u2502   \u2514\u2500\u252c side-channel-weakmap@1.0.2\n  \u2502     \u251c\u2500\u2500 call-bound@1.0.4 deduped\n  \u2502     \u251c\u2500\u2500 es-errors@1.3.0 deduped\n  \u2502     \u251c\u2500\u2500 get-intrinsic@1.3.0 deduped\n  \u2502     \u251c\u2500\u2500 object-inspect@1.14.0 deduped\n  \u2502     \u2514\u2500\u2500 side-channel-map@1.0.1 deduped\n  \u251c\u2500\u2500 range-parser@1.3.0\n  \u251c\u2500\u252c router@2.3.0\n  \u2502 \u251c\u2500\u2500 debug@4.4.3 deduped\n  \u2502 \u251c\u2500\u2500 depd@2.0.0 deduped\n  \u2502 \u251c\u2500\u2500 is-promise@4.0.0\n  \u2502 \u251c\u2500\u2500 parseurl@1.3.3 deduped\n  \u2502 \u2514\u2500\u2500 path-to-regexp@8.4.2\n  \u251c\u2500\u252c send@1.2.1\n  \u2502 \u251c\u2500\u2500 debug@4.4.3 deduped\n  \u2502 \u251c\u2500\u2500 encodeurl@2.0.3 deduped\n  \u2502 \u251c\u2500\u2500 escape-html@1.0.3 deduped\n  \u2502 \u251c\u2500\u2500 etag@1.8.1 deduped\n  \u2502 \u251c\u2500\u2500 fresh@2.0.0 deduped\n  \u2502 \u251c\u2500\u2500 http-errors@2.0.1 deduped\n  \u2502 \u251c\u2500\u2500 mime-types@3.0.2 deduped\n  \u2502 \u251c\u2500\u2500 ms@2.1.3 deduped\n  \u2502 \u251c\u2500\u2500 on-finished@2.4.2 deduped\n  \u2502 \u251c\u2500\u2500 range-parser@1.3.0 deduped\n  \u2502 \u2514\u2500\u2500 statuses@2.0.2 deduped\n  \u251c\u2500\u252c serve-static@2.2.1\n  \u2502 \u251c\u2500\u2500 encodeurl@2.0.3 deduped\n  \u2502 \u251c\u2500\u2500 escape-html@1.0.3 deduped\n  \u2502 \u251c\u2500\u2500 parseurl@1.3.3 deduped\n  \u2502 \u2514\u2500\u2500 send@1.2.1 deduped\n  \u251c\u2500\u2500 statuses@2.0.2\n  \u251c\u2500\u252c type-is@2.1.0\n  \u2502 \u251c\u2500\u2500 content-type@2.1.0 deduped\n  \u2502 \u251c\u2500\u2500 media-typer@1.1.1\n  \u2502 \u2514\u2500\u2500 mime-types@3.0.2 deduped\n  \u2514\u2500\u2500 vary@1.1.2\n\n",
+        "stderr": ""
+      },
+      {
+        "command": "npm audit signatures",
+        "started_at_utc": "2026-12-13T17:39:18.023426+00:00",
+        "exit_code": 0,
+        "stdout": "audited 65 packages in 19s\n\n65 packages have verified registry signatures\n\n6 packages have verified attestations\n\n",
+        "stderr": ""
+      }
+    ],
+    "express_resolved": {
+      "lock_path": "node_modules/express",
+      "package": "express",
+      "version": "5.3.0",
+      "resolved": "https://registry.npmjs.org/express/-/express-5.3.0.tgz",
+      "integrity": "sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g=="
+    },
+    "lockfile_summary": {
+      "lockfile_version": 3,
+      "direct_dependencies": {
+        "express": "^5.3.0"
+      },
+      "direct_package_count": 1,
+      "installed_package_entries_in_lockfile_excluding_root": 65,
+      "transitive_installed_entries": 64,
+      "unique_name_version_pairs": 65,
+      "counting_note": "Counts are package-lock.json package entries excluding the root project. Direct = root dependencies; transitive entries = all other installed entries. npm ls --all may also print deduped references, so lockfile entries are used for the count.",
+      "packages": [
+        {
+          "lock_path": "node_modules/accepts",
+          "package": "accepts",
+          "version": "2.0.0",
+          "resolved": "https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz",
+          "integrity": "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng=="
+        },
+        {
+          "lock_path": "node_modules/body-parser",
+          "package": "body-parser",
+          "version": "2.4.0",
+          "resolved": "https://registry.npmjs.org/body-parser/-/body-parser-2.4.0.tgz",
+          "integrity": "sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ=="
+        },
+        {
+          "lock_path": "node_modules/bytes",
+          "package": "bytes",
+          "version": "3.1.2",
+          "resolved": "https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz",
+          "integrity": "sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg=="
+        },
+        {
+          "lock_path": "node_modules/call-bind-apply-helpers",
+          "package": "call-bind-apply-helpers",
+          "version": "1.0.2",
+          "resolved": "https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz",
+          "integrity": "sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ=="
+        },
+        {
+          "lock_path": "node_modules/call-bound",
+          "package": "call-bound",
+          "version": "1.0.4",
+          "resolved": "https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz",
+          "integrity": "sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg=="
+        },
+        {
+          "lock_path": "node_modules/content-disposition",
+          "package": "content-disposition",
+          "version": "2.0.1",
+          "resolved": "https://registry.npmjs.org/content-disposition/-/content-disposition-2.0.1.tgz",
+          "integrity": "sha512-e+H0ZXHSWYrENhQzw1LPuP4oF5MzVKmDU6d3hxlvaPEYLLg62MxtQNPRx4SYSuYJSBUgnQIG4HIN2tEtNv7Dog=="
+        },
+        {
+          "lock_path": "node_modules/content-type",
+          "package": "content-type",
+          "version": "2.1.0",
+          "resolved": "https://registry.npmjs.org/content-type/-/content-type-2.1.0.tgz",
+          "integrity": "sha512-mj7UPXE0jaqaOsukNZRUEfEi2AcL7C/vwmwcHV0O97eO1E1pxBZuyjlZrx5seTaNBg1U6+o35wpa35Qfcc+7ag=="
+        },
+        {
+          "lock_path": "node_modules/cookie",
+          "package": "cookie",
+          "version": "0.7.2",
+          "resolved": "https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz",
+          "integrity": "sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w=="
+        },
+        {
+          "lock_path": "node_modules/cookie-signature",
+          "package": "cookie-signature",
+          "version": "1.2.2",
+          "resolved": "https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz",
+          "integrity": "sha512-D76uU73ulSXrD1UXF4KE2TMxVVwhsnCgfAyTg9k8P6KGZjlXKrOLe4dJQKI3Bxi5wjesZoFXJWElNWBjPZMbhg=="
+        },
+        {
+          "lock_path": "node_modules/debug",
+          "package": "debug",
+          "version": "4.4.3",
+          "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+          "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="
+        },
+        {
+          "lock_path": "node_modules/depd",
+          "package": "depd",
+          "version": "2.0.0",
+          "resolved": "https://registry.npmjs.org/depd/-/depd-2.0.0.tgz",
+          "integrity": "sha512-g7nH6P6dyDioJogAAGprGpCtVImJhpPk/roCzdb3fIh61/s/nPsfR6onyMwkCAR/OlC3yBC0lESvUoQEAssIrw=="
+        },
+        {
+          "lock_path": "node_modules/dunder-proto",
+          "package": "dunder-proto",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz",
+          "integrity": "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A=="
+        },
+        {
+          "lock_path": "node_modules/ee-first",
+          "package": "ee-first",
+          "version": "1.1.1",
+          "resolved": "https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz",
+          "integrity": "sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow=="
+        },
+        {
+          "lock_path": "node_modules/encodeurl",
+          "package": "encodeurl",
+          "version": "2.0.3",
+          "resolved": "https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.3.tgz",
+          "integrity": "sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w=="
+        },
+        {
+          "lock_path": "node_modules/es-define-property",
+          "package": "es-define-property",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz",
+          "integrity": "sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g=="
+        },
+        {
+          "lock_path": "node_modules/es-errors",
+          "package": "es-errors",
+          "version": "1.3.0",
+          "resolved": "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz",
+          "integrity": "sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw=="
+        },
+        {
+          "lock_path": "node_modules/es-object-atoms",
+          "package": "es-object-atoms",
+          "version": "1.1.2",
+          "resolved": "https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz",
+          "integrity": "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw=="
+        },
+        {
+          "lock_path": "node_modules/escape-html",
+          "package": "escape-html",
+          "version": "1.0.3",
+          "resolved": "https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz",
+          "integrity": "sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow=="
+        },
+        {
+          "lock_path": "node_modules/etag",
+          "package": "etag",
+          "version": "1.8.1",
+          "resolved": "https://registry.npmjs.org/etag/-/etag-1.8.1.tgz",
+          "integrity": "sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg=="
+        },
+        {
+          "lock_path": "node_modules/express",
+          "package": "express",
+          "version": "5.3.0",
+          "resolved": "https://registry.npmjs.org/express/-/express-5.3.0.tgz",
+          "integrity": "sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g=="
+        },
+        {
+          "lock_path": "node_modules/finalhandler",
+          "package": "finalhandler",
+          "version": "2.1.1",
+          "resolved": "https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz",
+          "integrity": "sha512-S8KoZgRZN+a5rNwqTxlZZePjT/4cnm0ROV70LedRHZ0p8u9fRID0hJUZQpkKLzro8LfmC8sx23bY6tVNxv8pQA=="
+        },
+        {
+          "lock_path": "node_modules/forwarded",
+          "package": "forwarded",
+          "version": "0.2.0",
+          "resolved": "https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz",
+          "integrity": "sha512-buRG0fpBtRHSTCOASe6hD258tEubFoRLb4ZNA6NxMVHNw2gOcwHo9wyablzMzOA5z9xA9L1KNjk/Nt6MT9aYow=="
+        },
+        {
+          "lock_path": "node_modules/fresh",
+          "package": "fresh",
+          "version": "2.0.0",
+          "resolved": "https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz",
+          "integrity": "sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A=="
+        },
+        {
+          "lock_path": "node_modules/function-bind",
+          "package": "function-bind",
+          "version": "1.1.2",
+          "resolved": "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz",
+          "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA=="
+        },
+        {
+          "lock_path": "node_modules/get-intrinsic",
+          "package": "get-intrinsic",
+          "version": "1.3.0",
+          "resolved": "https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz",
+          "integrity": "sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ=="
+        },
+        {
+          "lock_path": "node_modules/get-proto",
+          "package": "get-proto",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz",
+          "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g=="
+        },
+        {
+          "lock_path": "node_modules/gopd",
+          "package": "gopd",
+          "version": "1.2.0",
+          "resolved": "https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz",
+          "integrity": "sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg=="
+        },
+        {
+          "lock_path": "node_modules/has-symbols",
+          "package": "has-symbols",
+          "version": "1.1.0",
+          "resolved": "https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz",
+          "integrity": "sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ=="
+        },
+        {
+          "lock_path": "node_modules/hasown",
+          "package": "hasown",
+          "version": "2.0.4",
+          "resolved": "https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz",
+          "integrity": "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A=="
+        },
+        {
+          "lock_path": "node_modules/http-errors",
+          "package": "http-errors",
+          "version": "2.0.1",
+          "resolved": "https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz",
+          "integrity": "sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ=="
+        },
+        {
+          "lock_path": "node_modules/iconv-lite",
+          "package": "iconv-lite",
+          "version": "0.7.3",
+          "resolved": "https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.3.tgz",
+          "integrity": "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ=="
+        },
+        {
+          "lock_path": "node_modules/inherits",
+          "package": "inherits",
+          "version": "2.0.4",
+          "resolved": "https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz",
+          "integrity": "sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ=="
+        },
+        {
+          "lock_path": "node_modules/ipaddr.js",
+          "package": "ipaddr.js",
+          "version": "1.9.1",
+          "resolved": "https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz",
+          "integrity": "sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g=="
+        },
+        {
+          "lock_path": "node_modules/is-promise",
+          "package": "is-promise",
+          "version": "4.0.0",
+          "resolved": "https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz",
+          "integrity": "sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ=="
+        },
+        {
+          "lock_path": "node_modules/math-intrinsics",
+          "package": "math-intrinsics",
+          "version": "1.1.0",
+          "resolved": "https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz",
+          "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="
+        },
+        {
+          "lock_path": "node_modules/media-typer",
+          "package": "media-typer",
+          "version": "1.1.1",
+          "resolved": "https://registry.npmjs.org/media-typer/-/media-typer-1.1.1.tgz",
+          "integrity": "sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ=="
+        },
+        {
+          "lock_path": "node_modules/merge-descriptors",
+          "package": "merge-descriptors",
+          "version": "2.0.0",
+          "resolved": "https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz",
+          "integrity": "sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g=="
+        },
+        {
+          "lock_path": "node_modules/mime-db",
+          "package": "mime-db",
+          "version": "1.54.0",
+          "resolved": "https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz",
+          "integrity": "sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ=="
+        },
+        {
+          "lock_path": "node_modules/mime-types",
+          "package": "mime-types",
+          "version": "3.0.2",
+          "resolved": "https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz",
+          "integrity": "sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A=="
+        },
+        {
+          "lock_path": "node_modules/ms",
+          "package": "ms",
+          "version": "2.1.3",
+          "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+          "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
+        },
+        {
+          "lock_path": "node_modules/negotiator",
+          "package": "negotiator",
+          "version": "1.1.0",
+          "resolved": "https://registry.npmjs.org/negotiator/-/negotiator-1.1.0.tgz",
+          "integrity": "sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg=="
+        },
+        {
+          "lock_path": "node_modules/object-inspect",
+          "package": "object-inspect",
+          "version": "1.14.0",
+          "resolved": "https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz",
+          "integrity": "sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ=="
+        },
+        {
+          "lock_path": "node_modules/on-finished",
+          "package": "on-finished",
+          "version": "2.4.2",
+          "resolved": "https://registry.npmjs.org/on-finished/-/on-finished-2.4.2.tgz",
+          "integrity": "sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ=="
+        },
+        {
+          "lock_path": "node_modules/once",
+          "package": "once",
+          "version": "1.4.0",
+          "resolved": "https://registry.npmjs.org/once/-/once-1.4.0.tgz",
+          "integrity": "sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w=="
+        },
+        {
+          "lock_path": "node_modules/parseurl",
+          "package": "parseurl",
+          "version": "1.3.3",
+          "resolved": "https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz",
+          "integrity": "sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ=="
+        },
+        {
+          "lock_path": "node_modules/path-to-regexp",
+          "package": "path-to-regexp",
+          "version": "8.4.2",
+          "resolved": "https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.4.2.tgz",
+          "integrity": "sha512-qRcuIdP69NPm4qbACK+aDogI5CBDMi1jKe0ry5rSQJz8JVLsC7jV8XpiJjGRLLol3N+R5ihGYcrPLTno6pAdBA=="
+        },
+        {
+          "lock_path": "node_modules/proxy-addr",
+          "package": "proxy-addr",
+          "version": "2.0.8",
+          "resolved": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz",
+          "integrity": "sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ=="
+        },
+        {
+          "lock_path": "node_modules/qs",
+          "package": "qs",
+          "version": "6.17.2",
+          "resolved": "https://registry.npmjs.org/qs/-/qs-6.17.2.tgz",
+          "integrity": "sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw=="
+        },
+        {
+          "lock_path": "node_modules/range-parser",
+          "package": "range-parser",
+          "version": "1.3.0",
+          "resolved": "https://registry.npmjs.org/range-parser/-/range-parser-1.3.0.tgz",
+          "integrity": "sha512-hek2mFQpPuI4E1BBKrSto+BU3e3x4xuarsbiwr3+lf7p44juvFMV0XFWQAP3xUyqXA4RrXLIoaSUGbSt056ZMw=="
+        },
+        {
+          "lock_path": "node_modules/raw-body",
+          "package": "raw-body",
+          "version": "3.0.2",
+          "resolved": "https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz",
+          "integrity": "sha512-K5zQjDllxWkf7Z5xJdV0/B0WTNqx6vxG70zJE4N0kBs4LovmEYWJzQGxC9bS9RAKu3bgM40lrd5zoLJ12MQ5BA=="
+        },
+        {
+          "lock_path": "node_modules/router",
+          "package": "router",
+          "version": "2.3.0",
+          "resolved": "https://registry.npmjs.org/router/-/router-2.3.0.tgz",
+          "integrity": "sha512-bpowRfGjEPe8t9R6fJIzhwmyCGAXwKvxBUsgJm+bJukwdcWmUXbMo7p22w7aYmQBPQTUMNqMV39YX0kMou3z8w=="
+        },
+        {
+          "lock_path": "node_modules/safer-buffer",
+          "package": "safer-buffer",
+          "version": "2.1.2",
+          "resolved": "https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz",
+          "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg=="
+        },
+        {
+          "lock_path": "node_modules/send",
+          "package": "send",
+          "version": "1.2.1",
+          "resolved": "https://registry.npmjs.org/send/-/send-1.2.1.tgz",
+          "integrity": "sha512-1gnZf7DFcoIcajTjTwjwuDjzuz4PPcY2StKPlsGAQ1+YH20IRVrBaXSWmdjowTJ6u8Rc01PoYOGHXfP1mYcZNQ=="
+        },
+        {
+          "lock_path": "node_modules/serve-static",
+          "package": "serve-static",
+          "version": "2.2.1",
+          "resolved": "https://registry.npmjs.org/serve-static/-/serve-static-2.2.1.tgz",
+          "integrity": "sha512-xRXBn0pPqQTVQiC8wyQrKs2MOlX24zQ0POGaj0kultvoOCstBQM5yvOhAVSUwOMjQtTvsPWoNCHfPGwaaQJhTw=="
+        },
+        {
+          "lock_path": "node_modules/setprototypeof",
+          "package": "setprototypeof",
+          "version": "1.2.0",
+          "resolved": "https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz",
+          "integrity": "sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw=="
+        },
+        {
+          "lock_path": "node_modules/side-channel",
+          "package": "side-channel",
+          "version": "1.1.1",
+          "resolved": "https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz",
+          "integrity": "sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ=="
+        },
+        {
+          "lock_path": "node_modules/side-channel-list",
+          "package": "side-channel-list",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz",
+          "integrity": "sha512-mjn/0bi/oUURjc5Xl7IaWi/OJJJumuoJFQJfDDyO46+hBWsfaVM65TBHq2eoZBhzl9EchxOijpkbRC8SVBQU0w=="
+        },
+        {
+          "lock_path": "node_modules/side-channel-map",
+          "package": "side-channel-map",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz",
+          "integrity": "sha512-VCjCNfgMsby3tTdo02nbjtM/ewra6jPHmpThenkTYh8pG9ucZ/1P8So4u4FGBek/BjpOVsDCMoLA/iuBKIFXRA=="
+        },
+        {
+          "lock_path": "node_modules/side-channel-weakmap",
+          "package": "side-channel-weakmap",
+          "version": "1.0.2",
+          "resolved": "https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz",
+          "integrity": "sha512-WPS/HvHQTYnHisLo9McqBHOJk2FkHO/tlpvldyrnem4aeQp4hai3gythswg6p01oSoTl58rcpiFAjF2br2Ak2A=="
+        },
+        {
+          "lock_path": "node_modules/statuses",
+          "package": "statuses",
+          "version": "2.0.2",
+          "resolved": "https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz",
+          "integrity": "sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw=="
+        },
+        {
+          "lock_path": "node_modules/toidentifier",
+          "package": "toidentifier",
+          "version": "1.0.1",
+          "resolved": "https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz",
+          "integrity": "sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA=="
+        },
+        {
+          "lock_path": "node_modules/type-is",
+          "package": "type-is",
+          "version": "2.1.0",
+          "resolved": "https://registry.npmjs.org/type-is/-/type-is-2.1.0.tgz",
+          "integrity": "sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA=="
+        },
+        {
+          "lock_path": "node_modules/unpipe",
+          "package": "unpipe",
+          "version": "1.0.0",
+          "resolved": "https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz",
+          "integrity": "sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ=="
+        },
+        {
+          "lock_path": "node_modules/vary",
+          "package": "vary",
+          "version": "1.1.2",
+          "resolved": "https://registry.npmjs.org/vary/-/vary-1.1.2.tgz",
+          "integrity": "sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg=="
+        },
+        {
+          "lock_path": "node_modules/wrappy",
+          "package": "wrappy",
+          "version": "1.0.2",
+          "resolved": "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz",
+          "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ=="
+        }
+      ]
+    },
+    "one_transitive_package_from_package_lock": {
+      "lock_path": "node_modules/accepts",
+      "package": "accepts",
+      "version": "2.0.0",
+      "resolved": "https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz",
+      "integrity": "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng=="
+    },
+    "registry_metadata_for_installed_tree": [
+      {
+        "package": "accepts",
+        "version": "2.0.0",
+        "registry_url": "https://registry.npmjs.org/accepts/2.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "body-parser",
+        "version": "2.4.0",
+        "registry_url": "https://registry.npmjs.org/body-parser/2.4.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/body-parser@2.4.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "bytes",
+        "version": "3.1.2",
+        "registry_url": "https://registry.npmjs.org/bytes/3.1.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "call-bind-apply-helpers",
+        "version": "1.0.2",
+        "registry_url": "https://registry.npmjs.org/call-bind-apply-helpers/1.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "call-bound",
+        "version": "1.0.4",
+        "registry_url": "https://registry.npmjs.org/call-bound/1.0.4",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "content-disposition",
+        "version": "2.0.1",
+        "registry_url": "https://registry.npmjs.org/content-disposition/2.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "content-type",
+        "version": "2.1.0",
+        "registry_url": "https://registry.npmjs.org/content-type/2.1.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "cookie",
+        "version": "0.7.2",
+        "registry_url": "https://registry.npmjs.org/cookie/0.7.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "cookie-signature",
+        "version": "1.2.2",
+        "registry_url": "https://registry.npmjs.org/cookie-signature/1.2.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "debug",
+        "version": "4.4.3",
+        "registry_url": "https://registry.npmjs.org/debug/4.4.3",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "depd",
+        "version": "2.0.0",
+        "registry_url": "https://registry.npmjs.org/depd/2.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "dunder-proto",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/dunder-proto/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "ee-first",
+        "version": "1.1.1",
+        "registry_url": "https://registry.npmjs.org/ee-first/1.1.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "encodeurl",
+        "version": "2.0.3",
+        "registry_url": "https://registry.npmjs.org/encodeurl/2.0.3",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/encodeurl@2.0.3",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "es-define-property",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/es-define-property/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "es-errors",
+        "version": "1.3.0",
+        "registry_url": "https://registry.npmjs.org/es-errors/1.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "es-object-atoms",
+        "version": "1.1.2",
+        "registry_url": "https://registry.npmjs.org/es-object-atoms/1.1.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "escape-html",
+        "version": "1.0.3",
+        "registry_url": "https://registry.npmjs.org/escape-html/1.0.3",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "etag",
+        "version": "1.8.1",
+        "registry_url": "https://registry.npmjs.org/etag/1.8.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "express",
+        "version": "5.3.0",
+        "registry_url": "https://registry.npmjs.org/express/5.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/express@5.3.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "finalhandler",
+        "version": "2.1.1",
+        "registry_url": "https://registry.npmjs.org/finalhandler/2.1.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "forwarded",
+        "version": "0.2.0",
+        "registry_url": "https://registry.npmjs.org/forwarded/0.2.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "fresh",
+        "version": "2.0.0",
+        "registry_url": "https://registry.npmjs.org/fresh/2.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "function-bind",
+        "version": "1.1.2",
+        "registry_url": "https://registry.npmjs.org/function-bind/1.1.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "get-intrinsic",
+        "version": "1.3.0",
+        "registry_url": "https://registry.npmjs.org/get-intrinsic/1.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "get-proto",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/get-proto/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "gopd",
+        "version": "1.2.0",
+        "registry_url": "https://registry.npmjs.org/gopd/1.2.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "has-symbols",
+        "version": "1.1.0",
+        "registry_url": "https://registry.npmjs.org/has-symbols/1.1.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "hasown",
+        "version": "2.0.4",
+        "registry_url": "https://registry.npmjs.org/hasown/2.0.4",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "http-errors",
+        "version": "2.0.1",
+        "registry_url": "https://registry.npmjs.org/http-errors/2.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "iconv-lite",
+        "version": "0.7.3",
+        "registry_url": "https://registry.npmjs.org/iconv-lite/0.7.3",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "inherits",
+        "version": "2.0.4",
+        "registry_url": "https://registry.npmjs.org/inherits/2.0.4",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "ipaddr.js",
+        "version": "1.9.1",
+        "registry_url": "https://registry.npmjs.org/ipaddr.js/1.9.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "is-promise",
+        "version": "4.0.0",
+        "registry_url": "https://registry.npmjs.org/is-promise/4.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "math-intrinsics",
+        "version": "1.1.0",
+        "registry_url": "https://registry.npmjs.org/math-intrinsics/1.1.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "media-typer",
+        "version": "1.1.1",
+        "registry_url": "https://registry.npmjs.org/media-typer/1.1.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "merge-descriptors",
+        "version": "2.0.0",
+        "registry_url": "https://registry.npmjs.org/merge-descriptors/2.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "mime-db",
+        "version": "1.54.0",
+        "registry_url": "https://registry.npmjs.org/mime-db/1.54.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "mime-types",
+        "version": "3.0.2",
+        "registry_url": "https://registry.npmjs.org/mime-types/3.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "ms",
+        "version": "2.1.3",
+        "registry_url": "https://registry.npmjs.org/ms/2.1.3",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "negotiator",
+        "version": "1.1.0",
+        "registry_url": "https://registry.npmjs.org/negotiator/1.1.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "object-inspect",
+        "version": "1.14.0",
+        "registry_url": "https://registry.npmjs.org/object-inspect/1.14.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "on-finished",
+        "version": "2.4.2",
+        "registry_url": "https://registry.npmjs.org/on-finished/2.4.2",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/on-finished@2.4.2",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "once",
+        "version": "1.4.0",
+        "registry_url": "https://registry.npmjs.org/once/1.4.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "parseurl",
+        "version": "1.3.3",
+        "registry_url": "https://registry.npmjs.org/parseurl/1.3.3",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "path-to-regexp",
+        "version": "8.4.2",
+        "registry_url": "https://registry.npmjs.org/path-to-regexp/8.4.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "proxy-addr",
+        "version": "2.0.8",
+        "registry_url": "https://registry.npmjs.org/proxy-addr/2.0.8",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/proxy-addr@2.0.8",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "qs",
+        "version": "6.17.2",
+        "registry_url": "https://registry.npmjs.org/qs/6.17.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "range-parser",
+        "version": "1.3.0",
+        "registry_url": "https://registry.npmjs.org/range-parser/1.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "raw-body",
+        "version": "3.0.2",
+        "registry_url": "https://registry.npmjs.org/raw-body/3.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "router",
+        "version": "2.3.0",
+        "registry_url": "https://registry.npmjs.org/router/2.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/router@2.3.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "safer-buffer",
+        "version": "2.1.2",
+        "registry_url": "https://registry.npmjs.org/safer-buffer/2.1.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "send",
+        "version": "1.2.1",
+        "registry_url": "https://registry.npmjs.org/send/1.2.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "serve-static",
+        "version": "2.2.1",
+        "registry_url": "https://registry.npmjs.org/serve-static/2.2.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "setprototypeof",
+        "version": "1.2.0",
+        "registry_url": "https://registry.npmjs.org/setprototypeof/1.2.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "side-channel",
+        "version": "1.1.1",
+        "registry_url": "https://registry.npmjs.org/side-channel/1.1.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "side-channel-list",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/side-channel-list/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "side-channel-map",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/side-channel-map/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "side-channel-weakmap",
+        "version": "1.0.2",
+        "registry_url": "https://registry.npmjs.org/side-channel-weakmap/1.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "statuses",
+        "version": "2.0.2",
+        "registry_url": "https://registry.npmjs.org/statuses/2.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "toidentifier",
+        "version": "1.0.1",
+        "registry_url": "https://registry.npmjs.org/toidentifier/1.0.1",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "type-is",
+        "version": "2.1.0",
+        "registry_url": "https://registry.npmjs.org/type-is/2.1.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "unpipe",
+        "version": "1.0.0",
+        "registry_url": "https://registry.npmjs.org/unpipe/1.0.0",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "vary",
+        "version": "1.1.2",
+        "registry_url": "https://registry.npmjs.org/vary/1.1.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      },
+      {
+        "package": "wrappy",
+        "version": "1.0.2",
+        "registry_url": "https://registry.npmjs.org/wrappy/1.0.2",
+        "registry_signatures_present": true,
+        "attestations_present": false,
+        "attestations_url": null,
+        "provenance_predicate_type": null
+      }
+    ],
+    "packages_with_provenance_attestations": [
+      {
+        "package": "body-parser",
+        "version": "2.4.0",
+        "registry_url": "https://registry.npmjs.org/body-parser/2.4.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/body-parser@2.4.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "encodeurl",
+        "version": "2.0.3",
+        "registry_url": "https://registry.npmjs.org/encodeurl/2.0.3",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/encodeurl@2.0.3",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "express",
+        "version": "5.3.0",
+        "registry_url": "https://registry.npmjs.org/express/5.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/express@5.3.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "on-finished",
+        "version": "2.4.2",
+        "registry_url": "https://registry.npmjs.org/on-finished/2.4.2",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/on-finished@2.4.2",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "proxy-addr",
+        "version": "2.0.8",
+        "registry_url": "https://registry.npmjs.org/proxy-addr/2.0.8",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/proxy-addr@2.0.8",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      },
+      {
+        "package": "router",
+        "version": "2.3.0",
+        "registry_url": "https://registry.npmjs.org/router/2.3.0",
+        "registry_signatures_present": true,
+        "attestations_present": true,
+        "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/router@2.3.0",
+        "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+      }
+    ],
+    "example_without_provenance": {
+      "package": "accepts",
+      "version": "2.0.0",
+      "registry_url": "https://registry.npmjs.org/accepts/2.0.0",
+      "registry_signatures_present": true,
+      "attestations_present": false,
+      "attestations_url": null,
+      "provenance_predicate_type": null
+    },
+    "audit_signatures": {
+      "command": "npm audit signatures",
+      "started_at_utc": "2026-12-13T17:39:18.023426+00:00",
+      "exit_code": 0,
+      "stdout": "audited 65 packages in 19s\n\n65 packages have verified registry signatures\n\n6 packages have verified attestations\n\n",
+      "stderr": ""
+    }
+  },
+  "safety": "Throwaway temporary project and npm cache; --ignore-scripts on every install; installed package code/scripts never run; node_modules and downloads deleted after evidence capture; no secrets kept.",
+  "scope_note": "This completes the npm part of Exercise 1 and the npm audit signatures part of Exercise 4. It does not claim the pip repeat in Exercise 1 or Exercises 2, 3 and 5."
+}
