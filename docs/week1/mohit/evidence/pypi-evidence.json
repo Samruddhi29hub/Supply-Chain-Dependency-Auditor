@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-13T17:11:04.915682+00:00",
+  "package": "requests",
+  "version": "2.32.3",
+  "filename": "requests-2.32.3-py3-none-any.whl",
+  "pypi_json_url": "https://pypi.org/pypi/requests/2.32.3/json",
+  "download_url": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+  "file_size_bytes": 64928,
+  "official_sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+  "calculated_sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+  "original_result": "match",
+  "changed_byte_index_zero_based": 32464,
+  "changed_byte_old_value": 206,
+  "changed_byte_new_value": 207,
+  "changed_copy_sha256": "b2f9461f86d63535d60bfea371f900ccf8e37d872818df88ad1dacb6757e88d6",
+  "changed_result": "mismatch",
+  "safety": "Downloaded to temp only; not installed, not unpacked, not run; temp files deleted.",
+  "upload_time": "2024-05-29T15:37:47.027275Z"
+}
