@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-12-13T17:11:06.152349+00:00",
+  "hash_verified_package": {
+    "package": "lodash",
+    "version": "4.17.21",
+    "registry_url": "https://registry.npmjs.org/lodash",
+    "version_url": "https://registry.npmjs.org/lodash/4.17.21",
+    "published_at": "2021-02-20T15:42:16.891Z",
+    "resolved_tarball_url": "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz",
+    "integrity": "sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==",
+    "shasum_sha1_legacy": "679591c564c3bffaae8454cf0b3df370c3d6911c",
+    "registry_signatures_present": true,
+    "registry_signature_keyids": [
+      "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+    ],
+    "attestations_present": false,
+    "attestations_url": null,
+    "provenance_predicate_type": null,
+    "downloaded_size_bytes": 318961,
+    "calculated_integrity": "sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==",
+    "hash_result": "match"
+  },
+  "with_provenance": {
+    "package": "sigstore",
+    "version": "5.0.2",
+    "registry_url": "https://registry.npmjs.org/sigstore",
+    "version_url": "https://registry.npmjs.org/sigstore/5.0.2",
+    "published_at": "2026-12-09T18:45:26.173Z",
+    "resolved_tarball_url": "https://registry.npmjs.org/sigstore/-/sigstore-5.0.2.tgz",
+    "integrity": "sha512-Q3cCANTpChbGf0PeBuQpwGE/jyko+Z0GWOj0Mr+u04lfTFbBVwukKgUDhd+mchuGLvIUg+yMokgFaBnj71V6rg==",
+    "shasum_sha1_legacy": "5a08bbe30fc2fbfa1e11f041adf360d4a326c2e5",
+    "registry_signatures_present": true,
+    "registry_signature_keyids": [
+      "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+      "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+    ],
+    "attestations_present": true,
+    "attestations_url": "https://registry.npmjs.org/-/npm/v1/attestations/sigstore@5.0.2",
+    "provenance_predicate_type": "https://slsa.dev/provenance/v1"
+  },
+  "without_provenance": {
+    "package": "lodash",
+    "version": "4.17.21",
+    "attestations_present": false
+  },
+  "npm_audit_signatures": "Not run by this registry script. It was later actually run separately on 2026-12-13T17:39:12.667847+00:00; see evidence/npm-audit-signatures.json (65 verified registry signatures, 6 verified attestations).",
+  "safety": "Tarball downloaded to temp only for hashing; not installed, not unpacked, not run; deleted after hashing.",
+  "note": "Attestations present means a provenance record exists in registry metadata. Full Sigstore bundle verification is module work for a later week, not claimed here."
+}
